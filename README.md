@@ -18,5 +18,5 @@ A fully local, offline Question-Answering assistant built for the **AICTE Model 
 ## Run in Under 10 Minutes
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/on-device-ai-assistant.git
+   git clone [https://github.com/](https://github.com/)<SumitKumar-990>/on-device-ai-assistant.git
    cd on-device-ai-assistant
