@@ -20,3 +20,8 @@ A fully local, offline Question-Answering assistant built for the **AICTE Model 
    ```bash
    git clone [https://github.com/](https://github.com/)<SumitKumar-990>/on-device-ai-assistant.git
    cd on-device-ai-assistant
+<img width="1112" height="289" alt="image" src="https://github.com/user-attachments/assets/d35fde4a-ed43-4911-bd4f-77ee150a811a" />
+<img width="1051" height="243" alt="image" src="https://github.com/user-attachments/assets/47f0d76e-2174-411c-8360-c8c99fc93405" />
+<img width="1055" height="449" alt="image" src="https://github.com/user-attachments/assets/18fb2f15-6292-4a92-a9e9-87c05c2f656e" />
+<img width="1184" height="580" alt="image" src="https://github.com/user-attachments/assets/dedf08a7-f75d-4457-844d-2debe3eea8d8" />
+
